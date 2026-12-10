@@ -1,6 +1,6 @@
 # Graphics Integration
 
-This was originally a test set for BBC, which I have since dropped into a fresh instance of Vite to continue building out.
+This was originally a test set, which I have since dropped into a fresh instance of Vite to continue building out.
 
 :heavy_check_mark: Code in pure React / TypeScript
 
@@ -8,52 +8,15 @@ This was originally a test set for BBC, which I have since dropped into a fresh 
 
 ## Original specs
 
-More can be built out here as per the original specs of the test listed below:
+More can be built out here as per the original specs of the test, summarised below.
 
-### The Timeline Management
+The task was to play a short video with broadcast-style graphics animated on top of it, driven by a timeline of timecoded events:
 
-For this task, we want you to build a timeline out of events. These timeline ‘events’ represent actions that will trigger web motion in a web app you’ll build at a later step. We are calling the succession of events a timeline.
+- **Timeline** - an object listing the events, each with a start and end timecode (HH:MM:SS:FF), a caption type and its text. It should be easy to extend with more events.
+- **Graphics** - a logo (top left), a two-line name super (bottom left) and a larger title (middle left), each switched on or off programmatically over a transparent background.
+- **Triggers** - the video pauses when it reaches each event's start time and resumes when play is pressed, with each graphic shown and animated according to its event's start and end times.
 
-- Given the file located here: 
-https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4, create a web page containing a video web player playing the file mentioned above.
-- Given the list of events here below, create an object representation of the array
-
-| ID          | startTime (HH:MM:SS:FF) | endTime (HH:MM:SS:FF) | captionType | captionData                        |
-| ----------- | ----------------------- | --------------------- | ----------- | ---------------------------------- |
-| 0           | 00:00:01:00             | 00:00:10:00           | Logo        | action: on / location: top left    |
-| 1           | 00:00:02:00             | 00:00:03:20           | nameSuper   | line1: a rabbit hole               |
-| 2           | 00:00:04:00             | 00:00:05:10           | nameSuper   | line1: a tree / line2: (a big one) |
-Optional from here
-| 3           | 00:00:06:00             | 00:00:06:20           | nameSuper   | line1: some rocks                  |
-| 4           | 00:00:07:00             | 00:00:08:14           | nameSuper   | line1: some grass                  |
-| 5           | 00:00:09:00             | 00:00:10:00           | title       | text: the end                      |
-
-- Link both the timeline and the video player. 
-Upon starting, the video player will pause when its timecode reaches one of the **startTime** listed in the timeline object created at the above step. The player should resume playing at the click of the play button.
-
-### Web Animation
-
-For this task, you will create a web app with the modern javascript framework of your choice. This app will recreate the three graphical elements illustrated by the pictures here below. Note that the positioning of the element should be respected given the aspect ratio.
-
-- nameSuper
-Bottom-left; line 1 and 2 on top of each other
-- logo
-Here you will display the BBC logo. It can be found here: 
-https://static.files.bbci.co.uk/orbit/8161b75793cc3c38d814e1a4a19a2f6a/img/blq-orbit-blocks_grey.svg
-- title
-Middle-left; bigger text
--  The three elements will have the functionality of being turned (displayed) on or off programmatically.
-- The blue background in the pictures above must be interpreted as transparent.
-- The **title** and **nameSuper** element will take respectively one and two strings as parameters.
-
-### The Triggers
-
--  Given the two first tasks and knowing that the **names of the elements** in the second task are the **captionType** of the timeline in the first task, animate the elements on ‘top’ of the video player created in the first task.
--  __Expected result__: Upon playing the video, the different elements will be displayed / animated on top of said video according to their startingTime and en in the timeline defined above.
-
-### Non-functional Requirements
-
-- Timeline is easily extendable with other elements / events
+The video is [Big Buck Bunny](https://peach.blender.org/) (© Blender Foundation, CC BY 3.0).
 
 ## Available Scripts
 
