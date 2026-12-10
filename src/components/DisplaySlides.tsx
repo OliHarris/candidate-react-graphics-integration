@@ -1,5 +1,5 @@
 import { MutableRefObject } from "react";
-import bbcLogo from "../assets/images/blq-orbit-blocks_grey.svg";
+import placeholderLogo from "../assets/images/logo-placeholder.svg";
 
 interface DisplaySlidesInterface {
   timelineArray: {
@@ -79,8 +79,8 @@ const DisplaySlides = ({
       {nextStartTime > getTimelineNumber("logo", "startTime") &&
         video &&
         video.currentTime <= getTimelineNumber("logo", "endTime") && (
-          <figure id="bbc-logo">
-            <img className="svg" src={bbcLogo} alt="BBC logo" />
+          <figure id="logo-display">
+            <img className="svg" src={placeholderLogo} alt="Logo" />
           </figure>
         )}
 
